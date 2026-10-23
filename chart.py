@@ -16,6 +16,7 @@ class UsageChart(QtWidgets.QWidget):
 
         self.status_label = QtWidgets.QLabel("Waiting for implementation")
         self.graph = pg.PlotWidget()
+        self.graph.setBackground("#0a192f")  # Koyu lacivert arka plan
         self.graph.setTitle(title)
         self.graph.setLabel("left", "Usage", units="%")
         self.graph.setLabel("bottom", "Elapsed time", units="s")
