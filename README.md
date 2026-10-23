@@ -1,4 +1,4 @@
-# System Monitor
+  # System Monitor
 
 A PySide6 desktop app with three usage charts and a running-process table.
 The layout, chart helpers, and refresh timer are ready. Live data collection is
