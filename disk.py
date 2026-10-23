@@ -1,6 +1,4 @@
-
-"""Disk teammate: implement storage usage measurement in this file."""
-
+import platform
 import psutil
 from chart import UsageChart
 
@@ -8,8 +6,13 @@ from chart import UsageChart
 class DiskPanel(UsageChart):
     def __init__(self, parent=None):
         super().__init__("Disk Space Used", "#fbbf24", parent)
-        # Monitor the C: drive on Windows.
-        self.disk_path = "C:\\"
+        
+        # İşletim sistemine göre izlenecek disk yolunu dinamik olarak belirle
+        if platform.system() == "Windows":
+            self.disk_path = "C:\\"
+        else:
+            # macOS ve Linux için kök dizin (root)
+            self.disk_path = "/"
 
     def refresh(self):
         """Called once per second by the shared dashboard timer."""
