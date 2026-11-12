@@ -5,7 +5,7 @@ from chart import UsageChart
 
 class DiskPanel(UsageChart):
     def __init__(self, parent=None):
-        super().__init__("Disk Space Used", "#fbbf24", parent)
+        super().__init__("Disk Space Used", "#FFC889", parent)
         
         # İşletim sistemine göre izlenecek disk yolunu dinamik olarak belirle
         if platform.system() == "Windows":

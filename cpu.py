@@ -5,7 +5,7 @@ from chart import UsageChart
 
 class CpuPanel(UsageChart):
     def __init__(self, parent=None):
-        super().__init__("CPU Usage", "#ff69b4", parent)
+        super().__init__("CPU Usage", "#FF9F8A", parent)
         # TODO: Import psutil and establish a CPU measurement baseline here.
         # Baseline oluşturmak için ilk çağrıyı interval=None ile yapıyoruz.
         psutil.cpu_percent(interval=None)

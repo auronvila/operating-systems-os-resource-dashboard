@@ -5,7 +5,7 @@
 
 #class RamPanel(UsageChart):
     #def __init__(self, parent=None):
-       # super().__init__("RAM Usage", "#34d399", parent)
+       # super().__init__("RAM Usage", "#C7A4F3", parent)
 
    # def refresh(self):
         #"""Called once per second by the shared dashboard timer."""
@@ -20,7 +20,7 @@ from chart import UsageChart
 
 class RamPanel(UsageChart):
     def __init__(self, parent=None):
-        super().__init__("RAM Usage", "#34d399", parent)
+        super().__init__("RAM Usage", "#C7A4F3", parent)
 
     def refresh(self):
         """Called once per second by the shared dashboard timer."""
